@@ -70,4 +70,4 @@ proposal document.
 
 ## Author
 
-<Your Name>
+Kusuma Somashatti - [GitHub](https://github.com/kusumasomashattiecerymec-crypto) | [LinkedIn](https://www.linkedin.com/in/kusuma-somashatti/)
