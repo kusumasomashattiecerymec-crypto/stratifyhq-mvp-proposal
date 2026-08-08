@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StratifyHQ - MVP Project Proposal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #fafaf7;
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 45px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 6px;
+            height: 100%;
+            background: linear-gradient(to bottom, #2563eb, #1e40af);
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+            letter-spacing: -0.5px;
+        }
+
+        .live-link {
+            display: inline-block;
+            font-size: 13px;
+            color: #2563eb;
+            text-decoration: none;
+            margin-bottom: 24px;
+            font-family: 'Monaco', monospace;
+            padding: 4px 8px;
+            background: #f0f4ff;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .live-link:hover {
+            background: #e0e8ff;
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e5e5e0;
+        }
+
+        h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: #2563eb;
+            margin-top: 12px;
+            margin-bottom: 6px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #4a4a4a;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            margin-left: 0;
+            margin-bottom: 12px;
+        }
+
+        li {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #4a4a4a;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        li:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        .feature-box {
+            background: #f9fafb;
+            border-left: 3px solid #2563eb;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 2px;
+        }
+
+        .feature-box strong {
+            color: #1a1a1a;
+            font-size: 14px;
+        }
+
+        .feature-box p {
+            margin: 4px 0 0 0;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .future-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .future-item {
+            background: #f9fafb;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                padding: 35px 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>StratifyHQ</h1>
+        <a href="https://stratify-your-growth-81.lovable.app" class="live-link">https://stratify-your-growth-81.lovable.app</a>
+
+        <section>
+            <h2>Problem Statement</h2>
+            <p>Small business owners struggle to plan and manage their marketing effectively due to the lack of a simple, structured system for budgeting, scheduling, and tracking campaigns. This results in inconsistent efforts and wasted marketing spend.</p>
+        </section>
+
+        <section>
+            <h2>What I Am Building</h2>
+            <p>StratifyHQ is a company that helps small business owners build a more strategic marketing plan by allowing them to plan their budgets and schedule their marketing efforts. The platform simplifies marketing management through intuitive tools for budget allocation, campaign scheduling, and performance tracking.</p>
+        </section>
+
+        <section>
+            <h2>Core Features (MVP Scope)</h2>
+            
+            <div class="feature-box">
+                <strong>1. Budget Planner</strong>
+                <p>Allocate monthly budget across channels (Instagram, Google Ads, offline, etc.) with simple visual breakdown (pie/bar charts) for at-a-glance insights.</p>
+            </div>
+
+            <div class="feature-box">
+                <strong>2. Campaign Scheduler</strong>
+                <p>Calendar to plan campaigns (festivals, sales, launches) with the ability to assign budget and platform to each campaign.</p>
+            </div>
+
+            <div class="feature-box">
+                <strong>3. Basic Insights Dashboard</strong>
+                <p>Track planned vs actual spend with manual ROI input (leads/sales) and simple "what worked" summary for data-driven decisions.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Why These Features</h2>
+            <p>Small business owners waste money on unplanned, inconsistent marketing because they lack:</p>
+            <ul>
+                <li>A clear budget allocation strategy</li>
+                <li>A structured campaign calendar</li>
+                <li>Visibility into what's working</li>
+            </ul>
+            <p>These core features directly address these gaps and enable immediate value without overwhelming complexity.</p>
+        </section>
+
+        <section>
+            <h2>MVP Approach</h2>
+            <p>This project follows a Minimum Viable Product approach by:</p>
+            <ul>
+                <li>Focusing only on essential features</li>
+                <li>Prioritizing usability over completeness</li>
+                <li>Building a functional product that solves a real problem</li>
+                <li>Allowing scope for future improvements based on usage</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Future Scope</h2>
+            <div class="future-grid">
+                <div class="future-item"><strong>Phase 2:</strong> Smart Insights</div>
+                <div class="future-item"><strong>Phase 3:</strong> Collaboration</div>
+                <div class="future-item"><strong>Phase 4:</strong> Integration</div>
+                <div class="future-item"><strong>Phase 5:</strong> Advanced Planning</div>
+                <div class="future-item"><strong>Phase 6:</strong> AI Marketing Assistant</div>
+                <div class="future-item"><strong>Phase 7:</strong> Monetization Expansion</div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
